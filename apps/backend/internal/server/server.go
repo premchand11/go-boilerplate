@@ -8,10 +8,10 @@ import (
 	"time"
 
 	"github.com/newrelic/go-agent/v3/integrations/nrredis-v9"
-	"github.com/premchand11/go-boilerplate/internal/config"
-	"github.com/premchand11/go-boilerplate/internal/database"
-	"github.com/premchand11/go-boilerplate/internal/lib/job"
-	loggerPkg "github.com/premchand11/go-boilerplate/internal/logger"
+	"github.com/premchand11/tasker/internal/config"
+	"github.com/premchand11/tasker/internal/database"
+	"github.com/premchand11/tasker/internal/lib/job"
+	loggerPkg "github.com/premchand11/tasker/internal/logger"
 	"github.com/redis/go-redis/v9"
 	"github.com/rs/zerolog"
 )

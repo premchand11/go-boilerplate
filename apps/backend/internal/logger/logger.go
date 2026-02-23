@@ -8,7 +8,7 @@ import (
 	"time"
 
 	"github.com/newrelic/go-agent/v3/newrelic"
-	"github.com/premchand11/go-boilerplate/internal/config"
+	"github.com/premchand11/tasker/internal/config"
 	"github.com/rs/zerolog"
 	"github.com/rs/zerolog/pkgerrors"
 )

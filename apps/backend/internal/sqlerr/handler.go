@@ -7,7 +7,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/premchand11/go-boilerplate/internal/errs"
+	"github.com/premchand11/tasker/internal/errs"
 
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"

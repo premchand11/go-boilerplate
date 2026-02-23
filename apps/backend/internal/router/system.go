@@ -1,7 +1,7 @@
 package router
 
 import (
-	"github.com/premchand11/go-boilerplate/internal/handler"
+	"github.com/premchand11/tasker/internal/handler"
 
 	"github.com/labstack/echo/v4"
 )

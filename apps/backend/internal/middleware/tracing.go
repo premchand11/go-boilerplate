@@ -6,7 +6,7 @@ import (
 	"github.com/newrelic/go-agent/v3/integrations/nrpkgerrors"
 	"github.com/newrelic/go-agent/v3/newrelic"
 
-	"github.com/premchand11/go-boilerplate/internal/server"
+	"github.com/premchand11/tasker/internal/server"
 )
 
 type TracingMiddleware struct {

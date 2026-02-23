@@ -5,10 +5,11 @@ import (
 
 	"github.com/labstack/echo/v4"
 	echoMiddleware "github.com/labstack/echo/v4/middleware"
-	"github.com/premchand11/go-boilerplate/internal/handler"
-	"github.com/premchand11/go-boilerplate/internal/middleware"
-	"github.com/premchand11/go-boilerplate/internal/server"
-	"github.com/premchand11/go-boilerplate/internal/service"
+	"github.com/premchand11/tasker/internal/handler"
+	"github.com/premchand11/tasker/internal/middleware"
+	v1 "github.com/premchand11/tasker/internal/router/v1"
+	"github.com/premchand11/tasker/internal/server"
+	"github.com/premchand11/tasker/internal/service"
 	"golang.org/x/time/rate"
 )
 
@@ -54,7 +55,9 @@ func NewRouter(s *server.Server, h *handler.Handlers, services *service.Services
 	registerSystemRoutes(router, h)
 
 	// register versioned routes
-	router.Group("/api/v1")
+	v1Router := router.Group("/api/v1")
+
+	v1.RegisterV1Routes(v1Router, h, middlewares)
 
 	return router
 }

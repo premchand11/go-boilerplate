@@ -6,9 +6,9 @@ import (
 	"github.com/labstack/echo/v4"
 	"github.com/newrelic/go-agent/v3/integrations/nrpkgerrors"
 	"github.com/newrelic/go-agent/v3/newrelic"
-	"github.com/premchand11/go-boilerplate/internal/middleware"
-	"github.com/premchand11/go-boilerplate/internal/server"
-	"github.com/premchand11/go-boilerplate/internal/validation"
+	"github.com/premchand11/tasker/internal/middleware"
+	"github.com/premchand11/tasker/internal/server"
+	"github.com/premchand11/tasker/internal/validation"
 )
 
 // Handler provides base functionality for all handlers

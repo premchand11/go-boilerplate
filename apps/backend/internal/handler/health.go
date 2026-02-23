@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/premchand11/go-boilerplate/internal/middleware"
-	"github.com/premchand11/go-boilerplate/internal/server"
+	"github.com/premchand11/tasker/internal/middleware"
+	"github.com/premchand11/tasker/internal/server"
 
 	"github.com/labstack/echo/v4"
 )

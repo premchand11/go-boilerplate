@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"github.com/rs/zerolog"
-	"github.com/premchand11/go-boilerplate/internal/server"
+	"github.com/premchand11/tasker/internal/server"
 	"github.com/stretchr/testify/require"
 )
 

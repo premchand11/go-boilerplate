@@ -1,7 +1,7 @@
 package middleware
 
 import (
-	"github.com/premchand11/go-boilerplate/internal/server"
+	"github.com/premchand11/tasker/internal/server"
 )
 
 type RateLimitMiddleware struct {

@@ -8,14 +8,14 @@ import (
 	"os/signal"
 	"time"
 
-	"github.com/premchand11/go-boilerplate/internal/config"
-	"github.com/premchand11/go-boilerplate/internal/database"
-	"github.com/premchand11/go-boilerplate/internal/handler"
-	"github.com/premchand11/go-boilerplate/internal/logger"
-	"github.com/premchand11/go-boilerplate/internal/repository"
-	"github.com/premchand11/go-boilerplate/internal/router"
-	"github.com/premchand11/go-boilerplate/internal/server"
-	"github.com/premchand11/go-boilerplate/internal/service"
+	"github.com/premchand11/tasker/internal/config"
+	"github.com/premchand11/tasker/internal/database"
+	"github.com/premchand11/tasker/internal/handler"
+	"github.com/premchand11/tasker/internal/logger"
+	"github.com/premchand11/tasker/internal/repository"
+	"github.com/premchand11/tasker/internal/router"
+	"github.com/premchand11/tasker/internal/server"
+	"github.com/premchand11/tasker/internal/service"
 )
 
 const DefaultContextTimeout = 30

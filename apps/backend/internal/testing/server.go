@@ -4,9 +4,9 @@ import (
 	"time"
 
 	"github.com/rs/zerolog"
-	"github.com/premchand11/go-boilerplate/internal/config"
-	"github.com/premchand11/go-boilerplate/internal/database"
-	"github.com/premchand11/go-boilerplate/internal/server"
+	"github.com/premchand11/tasker/internal/config"
+	"github.com/premchand11/tasker/internal/database"
+	"github.com/premchand11/tasker/internal/server"
 )
 
 // CreateTestServer creates a server instance for testing

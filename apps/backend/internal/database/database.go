@@ -13,8 +13,8 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/jackc/pgx/v5/tracelog"
 	"github.com/newrelic/go-agent/v3/integrations/nrpgx5"
-	"github.com/premchand11/go-boilerplate/internal/config"
-	loggerConfig "github.com/premchand11/go-boilerplate/internal/logger"
+	"github.com/premchand11/tasker/internal/config"
+	loggerConfig "github.com/premchand11/tasker/internal/logger"
 	"github.com/rs/zerolog"
 )
 
